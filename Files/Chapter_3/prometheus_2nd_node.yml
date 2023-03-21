@@ -37,8 +37,9 @@ scrape_configs:
     static_configs:
       - targets: ['localhost:9100']
 
+    # Custom job name
   - job_name: My_2nd_node
-    # If prometheus-node-exporter is installed, grab stats about the local
-    # machine by default.
+    # Grab stats from another remote server
     static_configs:
-      - targets: ['172.31.3.121:9100']
+      # - targets: ['172.31.3.121:9100']
+      - targets: ['YOUR_SERVER_IP_ADDR']
